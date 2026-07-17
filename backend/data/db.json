@@ -1,0 +1,624 @@
+{
+  "products": [
+    {
+      "id": "p001",
+      "name": "Men Premium Cotton Shirt",
+      "category": "Men",
+      "section": "Dress",
+      "price": 1890,
+      "oldPrice": 2490,
+      "rating": 4.8,
+      "stock": 18,
+      "tag": "Best Seller",
+      "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80",
+      "description": "Smart cotton shirt for office, university and casual fashion.",
+      "colors": [
+        "Navy",
+        "White",
+        "Sky"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "p002",
+      "name": "Men Executive Blazer",
+      "category": "Men",
+      "section": "Dress",
+      "price": 5490,
+      "oldPrice": 6990,
+      "rating": 4.7,
+      "stock": 10,
+      "tag": "Premium",
+      "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=900&q=80",
+      "description": "Elegant blazer for presentation, formal event and dinner look.",
+      "colors": [
+        "Black",
+        "Charcoal"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "p003",
+      "name": "Men Urban Sneakers",
+      "category": "Men",
+      "section": "Shoes",
+      "price": 3290,
+      "oldPrice": 3990,
+      "rating": 4.6,
+      "stock": 22,
+      "tag": "Trending",
+      "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80",
+      "description": "Comfortable sneakers with clean urban style for daily use.",
+      "colors": [
+        "White",
+        "Black"
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43"
+      ]
+    },
+    {
+      "id": "p004",
+      "name": "Men Leather Travel Backpack",
+      "category": "Men",
+      "section": "Bags",
+      "price": 2990,
+      "oldPrice": 3490,
+      "rating": 4.5,
+      "stock": 14,
+      "tag": "New",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "description": "Laptop friendly backpack with premium leather-style finish.",
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "sizes": [
+        "Standard"
+      ]
+    },
+    {
+      "id": "p005",
+      "name": "Men Classic Watch",
+      "category": "Men",
+      "section": "Accessories",
+      "price": 2290,
+      "oldPrice": 2690,
+      "rating": 4.4,
+      "stock": 16,
+      "tag": "Hot",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80",
+      "description": "Modern wrist watch to complete a smart casual outfit.",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "sizes": [
+        "Standard"
+      ]
+    },
+    {
+      "id": "p006",
+      "name": "Men Denim Jacket",
+      "category": "Men",
+      "section": "Dress",
+      "price": 3790,
+      "oldPrice": 4490,
+      "rating": 4.6,
+      "stock": 13,
+      "tag": "Winter Pick",
+      "image": "https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=900&q=80",
+      "description": "Stylish denim jacket with premium wash and comfortable fit.",
+      "colors": [
+        "Blue",
+        "Dark Blue"
+      ],
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "p007",
+      "name": "Women Elegant Party Dress",
+      "category": "Women",
+      "section": "Dress",
+      "price": 4290,
+      "oldPrice": 5290,
+      "rating": 4.9,
+      "stock": 15,
+      "tag": "Best Seller",
+      "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+      "description": "Beautiful party dress for wedding, dinner and special programs.",
+      "colors": [
+        "Red",
+        "Black",
+        "Pink"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "p008",
+      "name": "Women Luxury Heels",
+      "category": "Women",
+      "section": "Shoes",
+      "price": 2990,
+      "oldPrice": 3790,
+      "rating": 4.8,
+      "stock": 19,
+      "tag": "Premium",
+      "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80",
+      "description": "Elegant high heels that match dresses and party outfits.",
+      "colors": [
+        "Nude",
+        "Black"
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39"
+      ]
+    },
+    {
+      "id": "p009",
+      "name": "Women Designer Handbag",
+      "category": "Women",
+      "section": "Bags",
+      "price": 3490,
+      "oldPrice": 4490,
+      "rating": 4.7,
+      "stock": 12,
+      "tag": "Trending",
+      "image": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "description": "Premium handbag with classy design and spacious interior.",
+      "colors": [
+        "Tan",
+        "Cream",
+        "Black"
+      ],
+      "sizes": [
+        "Standard"
+      ]
+    },
+    {
+      "id": "p010",
+      "name": "Women Makeup Beauty Kit",
+      "category": "Women",
+      "section": "Makeup",
+      "price": 2590,
+      "oldPrice": 3290,
+      "rating": 4.8,
+      "stock": 25,
+      "tag": "Hot",
+      "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80",
+      "description": "Complete makeup kit for daily glam, party look and bridal touch-up.",
+      "colors": [
+        "Multi"
+      ],
+      "sizes": [
+        "Standard"
+      ]
+    },
+    {
+      "id": "p011",
+      "name": "Women Premium Perfume",
+      "category": "Women",
+      "section": "Accessories",
+      "price": 1990,
+      "oldPrice": 2490,
+      "rating": 4.6,
+      "stock": 20,
+      "tag": "New",
+      "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "description": "Long-lasting perfume with elegant fragrance for daily and party use.",
+      "colors": [
+        "Rose",
+        "Vanilla"
+      ],
+      "sizes": [
+        "50ml"
+      ]
+    },
+    {
+      "id": "p012",
+      "name": "Women Sunglasses Collection",
+      "category": "Women",
+      "section": "Accessories",
+      "price": 1490,
+      "oldPrice": 1890,
+      "rating": 4.5,
+      "stock": 21,
+      "tag": "Trending",
+      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80",
+      "description": "Stylish sunglasses for summer, travel and outdoor fashion.",
+      "colors": [
+        "Black",
+        "Brown"
+      ],
+      "sizes": [
+        "Standard"
+      ]
+    },
+    {
+      "id": "p013",
+      "name": "Kids Party Frock",
+      "category": "Kids",
+      "section": "Dress",
+      "price": 2190,
+      "oldPrice": 2790,
+      "rating": 4.8,
+      "stock": 17,
+      "tag": "Cute Pick",
+      "image": "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=80",
+      "description": "Cute party frock for birthday, family program and festive look.",
+      "colors": [
+        "Pink",
+        "Yellow"
+      ],
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y"
+      ]
+    },
+    {
+      "id": "p014",
+      "name": "Kids Color Sneakers",
+      "category": "Kids",
+      "section": "Shoes",
+      "price": 1690,
+      "oldPrice": 2190,
+      "rating": 4.7,
+      "stock": 24,
+      "tag": "Best Seller",
+      "image": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=900&q=80",
+      "description": "Comfortable sneakers for school, playground and casual days.",
+      "colors": [
+        "White",
+        "Blue"
+      ],
+      "sizes": [
+        "28",
+        "29",
+        "30",
+        "31"
+      ]
+    },
+    {
+      "id": "p015",
+      "name": "Kids School Backpack",
+      "category": "Kids",
+      "section": "Bags",
+      "price": 1390,
+      "oldPrice": 1790,
+      "rating": 4.6,
+      "stock": 20,
+      "tag": "New",
+      "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=80",
+      "description": "Colorful backpack with light weight design and multiple pockets.",
+      "colors": [
+        "Blue",
+        "Purple"
+      ],
+      "sizes": [
+        "Small",
+        "Medium"
+      ]
+    },
+    {
+      "id": "p016",
+      "name": "Kids Winter Hoodie",
+      "category": "Kids",
+      "section": "Dress",
+      "price": 1890,
+      "oldPrice": 2390,
+      "rating": 4.5,
+      "stock": 18,
+      "tag": "Winter Pick",
+      "image": "https://images.unsplash.com/photo-1548778943-5bbeeb1ba6c1?auto=format&fit=crop&w=900&q=80",
+      "description": "Soft hoodie for comfortable winter and casual wear.",
+      "colors": [
+        "Grey",
+        "Red"
+      ],
+      "sizes": [
+        "3-4Y",
+        "5-6Y",
+        "7-8Y"
+      ]
+    },
+    {
+      "id": "p017",
+      "name": "Kids Fashion Cap",
+      "category": "Kids",
+      "section": "Accessories",
+      "price": 790,
+      "oldPrice": 990,
+      "rating": 4.4,
+      "stock": 28,
+      "tag": "Hot",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=900&q=80",
+      "description": "Cute cap to complete kids casual fashion outfit.",
+      "colors": [
+        "Yellow",
+        "Blue"
+      ],
+      "sizes": [
+        "Standard"
+      ]
+    },
+    {
+      "id": "p018",
+      "name": "Women Casual Co-ord Set",
+      "category": "Women",
+      "section": "Dress",
+      "price": 3290,
+      "oldPrice": 3990,
+      "rating": 4.7,
+      "stock": 15,
+      "tag": "New",
+      "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80",
+      "description": "Trendy co-ord set for outing, university and travel fashion.",
+      "colors": [
+        "Beige",
+        "Olive"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
+    },
+    {
+      "id": "p019",
+      "name": "Men Leather Loafers",
+      "category": "Men",
+      "section": "Shoes",
+      "price": 3590,
+      "oldPrice": 4290,
+      "rating": 4.6,
+      "stock": 11,
+      "tag": "Premium",
+      "image": "https://images.unsplash.com/photo-1511556532299-8f662fc26c06?auto=format&fit=crop&w=900&q=80",
+      "description": "Smart loafers for office, formal meetings and events.",
+      "colors": [
+        "Brown",
+        "Black"
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43"
+      ]
+    },
+    {
+      "id": "p020",
+      "name": "Women Office Tote Bag",
+      "category": "Women",
+      "section": "Bags",
+      "price": 2890,
+      "oldPrice": 3590,
+      "rating": 4.6,
+      "stock": 13,
+      "tag": "Office Pick",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "description": "Professional tote bag with clean design and roomy storage.",
+      "colors": [
+        "Black",
+        "Camel"
+      ],
+      "sizes": [
+        "Standard"
+      ]
+    },
+    {
+      "id": "p021",
+      "name": "Skin Care Makeup Set",
+      "category": "Women",
+      "section": "Makeup",
+      "price": 1890,
+      "oldPrice": 2390,
+      "rating": 4.5,
+      "stock": 26,
+      "tag": "Beauty Pick",
+      "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=80",
+      "description": "Daily skincare and light makeup combo for fresh look.",
+      "colors": [
+        "Multi"
+      ],
+      "sizes": [
+        "Standard"
+      ]
+    },
+    {
+      "id": "p022",
+      "name": "Luxury Lipstick Set",
+      "category": "Women",
+      "section": "Makeup",
+      "price": 1190,
+      "oldPrice": 1590,
+      "rating": 4.7,
+      "stock": 30,
+      "tag": "Best Seller",
+      "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=900&q=80",
+      "description": "Matte lipstick set with popular shades for everyday style.",
+      "colors": [
+        "Nude",
+        "Red",
+        "Rose"
+      ],
+      "sizes": [
+        "Set"
+      ]
+    },
+    {
+      "id": "p023",
+      "name": "Men Graphic T-Shirt",
+      "category": "Men",
+      "section": "Dress",
+      "price": 990,
+      "oldPrice": 1290,
+      "rating": 4.4,
+      "stock": 35,
+      "tag": "Budget Pick",
+      "image": "https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=900&q=80",
+      "description": "Soft graphic t-shirt for daily casual style.",
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ]
+    },
+    {
+      "id": "p024",
+      "name": "Women White Sneakers",
+      "category": "Women",
+      "section": "Shoes",
+      "price": 2590,
+      "oldPrice": 3190,
+      "rating": 4.6,
+      "stock": 18,
+      "tag": "Trending",
+      "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=80",
+      "description": "Clean white sneakers for casual, campus and travel looks.",
+      "colors": [
+        "White"
+      ],
+      "sizes": [
+        "36",
+        "37",
+        "38",
+        "39"
+      ]
+    },
+    {
+      "id": "p025",
+      "name": "Kids Sports Shoes",
+      "category": "Kids",
+      "section": "Shoes",
+      "price": 1790,
+      "oldPrice": 2290,
+      "rating": 4.5,
+      "stock": 22,
+      "tag": "Sporty",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "description": "Lightweight shoes for running, sports and school activities.",
+      "colors": [
+        "Red",
+        "Black"
+      ],
+      "sizes": [
+        "29",
+        "30",
+        "31",
+        "32"
+      ]
+    },
+    {
+      "id": "p026",
+      "name": "Kids Mini Shoulder Bag",
+      "category": "Kids",
+      "section": "Bags",
+      "price": 990,
+      "oldPrice": 1290,
+      "rating": 4.3,
+      "stock": 16,
+      "tag": "Cute Pick",
+      "image": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?auto=format&fit=crop&w=900&q=80",
+      "description": "Small shoulder bag for kids party and casual outings.",
+      "colors": [
+        "Pink",
+        "Blue"
+      ],
+      "sizes": [
+        "Mini"
+      ]
+    },
+    {
+      "id": "p027",
+      "name": "Makeup Brush Set",
+      "category": "Women",
+      "section": "Makeup",
+      "price": 1490,
+      "oldPrice": 1890,
+      "rating": 4.6,
+      "stock": 27,
+      "tag": "Beauty Pick",
+      "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80",
+      "description": "Soft makeup brush set for smooth foundation, blush and eye makeup.",
+      "colors": [
+        "Rose Gold"
+      ],
+      "sizes": [
+        "Set"
+      ]
+    },
+    {
+      "id": "p028",
+      "name": "Women Fashion Scarf",
+      "category": "Women",
+      "section": "Accessories",
+      "price": 890,
+      "oldPrice": 1190,
+      "rating": 4.4,
+      "stock": 23,
+      "tag": "New",
+      "image": "https://images.unsplash.com/photo-1526045431048-f857369baa09?auto=format&fit=crop&w=900&q=80",
+      "description": "Elegant scarf to style with dress, kurti and winter outfits.",
+      "colors": [
+        "Cream",
+        "Maroon"
+      ],
+      "sizes": [
+        "Standard"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": "u-1783704488955",
+      "name": "Priyanka Dhar",
+      "email": "priyankadhar3883@gmail.com",
+      "phone": "01876524242",
+      "password": "121032",
+      "address": "ctg",
+      "createdAt": "2026-07-10T17:28:08.955Z"
+    },
+    {
+      "id": "u001",
+      "name": "Demo Customer",
+      "email": "customer@shoppingzone.com",
+      "phone": "01700000000",
+      "password": "customer123",
+      "address": "Dhaka, Bangladesh",
+      "createdAt": "2026-06-26T00:00:00.000Z"
+    }
+  ],
+  "orders": [],
+  "contacts": [],
+  "newsletter": []
+}
